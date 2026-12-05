@@ -1,0 +1,105 @@
+﻿fdc_id,food_name_tr,description,nutrient_id,nutrient_name_tr,amount,unit_name,source,reference_amount_g
+167746,Limon,"Lemons, raw, without peel",1162,C Vitamini,53.0,MG,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1089,Demir,0.6,MG,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1090,Magnezyum,8.0,MG,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1004,Toplam Yağ,0.3,G,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1087,Kalsiyum,26.0,MG,USDA FoodData Central - SR Legacy,100
+167746,Limon,"Lemons, raw, without peel",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1087,Kalsiyum,99.0,MG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1089,Demir,2.71,MG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1090,Magnezyum,79.0,MG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1162,C Vitamini,28.1,MG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1004,Toplam Yağ,0.39,G,USDA FoodData Central - SR Legacy,100
+168462,Çiğ ıspanak,"Spinach, raw",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1087,Kalsiyum,37.0,MG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1089,Demir,2.41,MG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1090,Magnezyum,20.0,MG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1004,Toplam Yağ,15.54,G,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1178,B12 Vitamini,2.79,UG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+168650,Pişmiş dana kıyma,"Beef, ground, 70% lean meat / 30% fat, patty cooked, pan-broiled",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1087,Kalsiyum,25.0,MG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1004,Toplam Yağ,1.92,G,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1089,Demir,3.6,MG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1090,Magnezyum,124.0,MG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+168889,Sert kırmızı buğday,"Wheat, hard red spring",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1087,Kalsiyum,40.0,MG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1004,Toplam Yağ,0.12,G,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1162,C Vitamini,53.2,MG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1089,Demir,0.1,MG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1090,Magnezyum,10.0,MG,USDA FoodData Central - SR Legacy,100
+169097,Portakal,"Oranges, raw, all commercial varieties",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1089,Demir,3.71,MG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1090,Magnezyum,270.0,MG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1004,Toplam Yağ,49.93,G,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1087,Kalsiyum,269.0,MG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+170567,Badem,"Nuts, almonds",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1114,D Vitamini,0.1,UG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1089,Demir,0.05,MG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1090,Magnezyum,12.0,MG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1162,C Vitamini,0.5,MG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1178,B12 Vitamini,0.37,UG,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1004,Toplam Yağ,3.25,G,USDA FoodData Central - SR Legacy,100
+171284,Sade yoğurt,"Yogurt, plain, whole milk",1087,Kalsiyum,121.0,MG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1178,B12 Vitamini,0.89,UG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1089,Demir,1.75,MG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1090,Magnezyum,12.0,MG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1087,Kalsiyum,56.0,MG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1004,Toplam Yağ,9.51,G,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1114,D Vitamini,2.0,UG,USDA FoodData Central - SR Legacy,100
+171287,Çiğ yumurta,"Egg, whole, raw, fresh",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1004,Toplam Yağ,100.0,G,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1087,Kalsiyum,1.0,MG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1089,Demir,0.56,MG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1090,Magnezyum,0.0,MG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+171413,Zeytinyağı,"Oil, olive, salad or cooking",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1004,Toplam Yağ,0.02,G,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1087,Kalsiyum,2.0,MG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1089,Demir,0.01,MG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1090,Magnezyum,3.0,MG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+171890,Demlenmiş kahve,"Beverages, coffee, brewed, prepared with tap water",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1178,B12 Vitamini,3.05,UG,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1089,Demir,1.03,MG,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1090,Magnezyum,37.0,MG,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1004,Toplam Yağ,8.13,G,USDA FoodData Central - SR Legacy,100
+171998,Pişmiş Atlantik somonu,"Fish, salmon, Atlantic, wild, cooked, dry heat",1087,Kalsiyum,15.0,MG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1114,D Vitamini,0.1,UG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1087,Kalsiyum,113.0,MG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1004,Toplam Yağ,3.27,G,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1178,B12 Vitamini,0.45,UG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1089,Demir,0.03,MG,USDA FoodData Central - SR Legacy,100
+172217,Tam yağlı süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",1090,Magnezyum,10.0,MG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1089,Demir,3.33,MG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1090,Magnezyum,36.0,MG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1162,C Vitamini,1.5,MG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1004,Toplam Yağ,0.38,G,USDA FoodData Central - SR Legacy,100
+172421,Haşlanmış mercimek,"Lentils, mature seeds, cooked, boiled, without salt",1087,Kalsiyum,19.0,MG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1089,Demir,0.02,MG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1090,Magnezyum,3.0,MG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1178,B12 Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1004,Toplam Yağ,0.0,G,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1087,Kalsiyum,0.0,MG,USDA FoodData Central - SR Legacy,100
+173227,Demlenmiş siyah çay,"Beverages, tea, black, brewed, prepared with tap water",1114,D Vitamini,0.0,UG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1114,D Vitamini,0.4,UG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1004,Toplam Yağ,21.49,G,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1087,Kalsiyum,493.0,MG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1089,Demir,0.65,MG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1090,Magnezyum,19.0,MG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1162,C Vitamini,0.0,MG,USDA FoodData Central - SR Legacy,100
+173420,Feta peyniri,"Cheese, feta",1178,B12 Vitamini,1.69,UG,USDA FoodData Central - SR Legacy,100

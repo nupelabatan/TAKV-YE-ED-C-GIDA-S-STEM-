@@ -1,0 +1,45 @@
+# Python sanal ortam
+.venv/
+venv/
+env/
+
+# Python gecici dosyalari
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Ham USDA veri setleri
+data/food.csv
+data/food_category.csv
+data/food_nutrient.csv
+data/nutrient.csv
+
+# iDISK veri setleri
+data/DSI.csv
+data/clean_supplement_dataset.csv
+
+# Gizli bilgiler
+.env
+.env.*
+*.key
+*.pem
+
+# Veritabani dosyalari
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE ayarlari
+.vscode/
+.idea/
+
+# Flutter gecici dosyalari
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Sistem dosyalari
+.DS_Store
+Thumbs.db
