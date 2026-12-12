@@ -95,8 +95,7 @@
         "user_message": "Kalsiyum ile demir arasında olası bir emilim etkileşimi bulunmaktadır.",
         "limitations": "Etkileşim kesin olarak kanıtlanmamıştır. Uzun dönem demir durumu üzerindeki etkisi farklı olabilir.",
         "expert_reviewed": false
-    }
-,
+    },
     {
         "rule_id": "R005",
         "supplement_id": "DSI000022",
@@ -120,8 +119,7 @@
         "user_message": "Yağ içeren besinler D vitamini emilimini destekleyebilir.",
         "limitations": "D vitamini besinsel yağ olmadan da emilebilir. Kesin bir yağ miktarı veya emilim artış oranı belirlenmemiştir.",
         "expert_reviewed": false
-    }
-,
+    },
     {
         "rule_id": "R006",
         "supplement_id": "DSI000071",
@@ -146,8 +144,7 @@
         "user_message": "D vitamini kalsiyum emiliminde önemli bir rol oynar.",
         "limitations": "Bu fizyolojik ilişki iki takviyenin aynı anda alınmasını gerektirmez. Tüketim kayıtlarından kişinin D vitamini düzeyi belirlenemez.",
         "expert_reviewed": false
-    }
-,
+    },
     {
         "rule_id": "R007",
         "supplement_id": "DSI000071",
@@ -195,8 +192,7 @@
         "user_message": "Oksalat bazı besinlerdeki kalsiyumun emilimini azaltabilir.",
         "limitations": "Etki oksalat miktarına ve besin içeriğine bağlıdır. Takviye emilimine doğrudan genellenemez.",
         "expert_reviewed": false
-    }
-,
+    },
     {
         "rule_id": "R009",
         "supplement_id": "DSI000161",
@@ -221,8 +217,7 @@
         "user_message": "Çok yüksek miktarda çinko takviyesi magnezyum emilimini olumsuz etkileyebilir.",
         "limitations": "Araştırmadaki 142 mg günlük çinko miktarı kesin bir etkileşim eşiği değildir. Normal besin tüketimine genellenemez.",
         "expert_reviewed": false
-    }
-,
+    },
     {
         "rule_id": "R010",
         "supplement_id": "DSI000020",
@@ -236,16 +231,16 @@
             "relationship_type": "physiological"
         },
         "mechanism": "Mide asidi besinlerde proteine bağlı bulunan B12 vitamininin serbestleşmesine yardımcı olur.",
-        "evidence_type": "scientific_reference_pending_verification",
+        "evidence_type": "scientific_reference_summary",
         "source": {
             "organization": "NIH Office of Dietary Supplements",
-            "title": "Vitamin B12 - Health Professional Fact Sheet",
-            "section": "Introduction",
-            "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
-            "access_date": null
+            "title": "Vitamin B12 - Consumer Fact Sheet",
+            "section": "Am I getting enough vitamin B12?",
+            "url": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/",
+            "access_date": "2026-12-12"
         },
         "user_message": "Mide asidi besin kaynaklı B12 vitamininin emilim sürecinde önemli rol oynar.",
-        "limitations": "Takviyelerdeki serbest B12 vitamini aynı ayrıştırma işlemine ihtiyaç duymaz. Tüketim kayıtlarından mide asidi düzeyi belirlenemez.",
+        "limitations": "Takviyelerdeki serbest B12 vitamini aynı ayrıştırma işlemine ihtiyaç duymaz. Tüketim kayıtlarından mide asidi düzeyi belirlenemez. Bu fizyolojik ilişki doğrudan bir takviye-besin tüketim önerisi değildir.",
         "expert_reviewed": false
     }
 ]

@@ -1,0 +1,122 @@
+[
+    {
+        "relation_id": "FCR001",
+        "fdc_id": 173227,
+        "food_name": "Demlenmiş siyah çay",
+        "component": "Polifenol",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "human_study",
+        "source": {
+            "authors": "Hurrell, Reddy ve Cook",
+            "year": 1999,
+            "title": "Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/10999016/",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Polifenol miktarı çayın türüne ve demleme koşullarına bağlıdır.",
+        "expert_reviewed": false
+    },
+    {
+        "relation_id": "FCR002",
+        "fdc_id": 171890,
+        "food_name": "Demlenmiş kahve",
+        "component": "Polifenol",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "human_study",
+        "source": {
+            "authors": "Hurrell, Reddy ve Cook",
+            "year": 1999,
+            "title": "Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/10999016/",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Polifenol miktarı kahvenin türüne ve hazırlanma yöntemine bağlıdır.",
+        "expert_reviewed": false
+    },
+    {
+        "relation_id": "FCR003",
+        "fdc_id": 168889,
+        "food_name": "Sert kırmızı buğday",
+        "component": "Fitat",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "food_category_reference",
+        "source": {
+            "authors": "Nguyen ve Watts-Williams",
+            "year": 2025,
+            "title": "Phytate content and micronutrient bioavailability of cereal and pulse products available in Australian supermarkets",
+            "url": "https://doi.org/10.1016/j.jfca.2024.107165",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Kaynak tahıl grubu düzeyinde kanıt sağlar. Seçilen USDA kaydına özgü ölçüm bulunmamaktadır.",
+        "expert_reviewed": false
+    },
+    {
+        "relation_id": "FCR004",
+        "fdc_id": 172421,
+        "food_name": "Haşlanmış mercimek",
+        "component": "Fitat",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "food_category_reference",
+        "source": {
+            "authors": "Nguyen ve Watts-Williams",
+            "year": 2025,
+            "title": "Phytate content and micronutrient bioavailability of cereal and pulse products available in Australian supermarkets",
+            "url": "https://doi.org/10.1016/j.jfca.2024.107165",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Islatma ve pişirme işlemleri fitat miktarını değiştirebilir. Seçilen USDA kaydına özgü ölçüm bulunmamaktadır.",
+        "expert_reviewed": false
+    },
+    {
+        "relation_id": "FCR005",
+        "fdc_id": 170567,
+        "food_name": "Badem",
+        "component": "Fitat",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "secondary_literature_reference",
+        "source": {
+            "organization": "Technical University of Munich",
+            "title": "Phytic acid and phytate content in foods",
+            "section": "Background - Table 4",
+            "url": "https://mediatum.ub.tum.de/doc/1485165/1485165.pdf",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Kaynak ikincil literatür bilgisi sunmaktadır. Bademin çeşidine ve işlenme durumuna göre fitat miktarı değişebilir.",
+        "expert_reviewed": false
+    },
+    {
+        "relation_id": "FCR006",
+        "fdc_id": 168462,
+        "food_name": "Çiğ ıspanak",
+        "component": "Oksalat",
+        "relation": "contains",
+        "presence": true,
+        "amount": null,
+        "unit": null,
+        "evidence_type": "scientific_reference_summary",
+        "source": {
+            "organization": "NIH Office of Dietary Supplements",
+            "title": "Calcium - Health Professional Fact Sheet",
+            "section": "Sources of Calcium",
+            "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+            "access_date": "2026-12-12"
+        },
+        "limitations": "Oksalat miktarı yetiştirme ve hazırlama koşullarına bağlıdır. Besinsel kalsiyumla ilgili bulgular takviyelere doğrudan genellenemez.",
+        "expert_reviewed": false
+    }
+]
